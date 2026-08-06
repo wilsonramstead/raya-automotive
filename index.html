@@ -1,0 +1,725 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raya Automotive and Upfitting — Honest Auto Repair in Monterey, CA | 4.9★ Local Mechanic</title>
+<meta name="description" content="Raya Automotive and Upfitting is the honest, fair-priced auto repair shop in the heart of Monterey — master mechanic Juan Raya and a small, trusted team. Diagnostics, general repair, engine work and common-sense fixes. Rated 4.9★ by 35 local drivers. Call (831) 208-9607.">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raya Automotive and Upfitting — Honest Auto Repair in Monterey">
+<meta property="og:description" content="Master mechanic Juan Raya and a small, trusted team. Honest diagnostics, fair prices and common-sense repairs — rated 4.9★ by 35 Monterey drivers.">
+<meta property="og:url" content="https://wilsoninnovations.net/raya-automotive/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=1200&q=70&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Raya Automotive and Upfitting — Honest Auto Repair, Monterey">
+<meta name="twitter:description" content="Honest, fair-priced auto repair from master mechanic Juan Raya. Diagnostics, engine work and common-sense fixes. Rated 4.9★ by 35 Monterey drivers.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=1200&q=70&auto=format&fit=crop">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stick+No+Bills:wght@400;500;600;700;800&family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --rust:#c2551f;        /* primary copper-rust accent */
+    --rust-d:#a1421a;      /* deep rust for text/buttons on light */
+    --rust-br:#e07a3e;     /* bright accent */
+    --rust-tint:#f6e0d1;   /* soft clay wash */
+    --rust-tint-2:#fbeee2;
+    --ink:#241b16;         /* espresso ink */
+    --ink-soft:#5f4d40;
+    --muted:#8b7868;
+    --espresso:#1b1310;    /* deep panels / footer */
+    --espresso-2:#241812;
+    --coffee:#33241c;
+    --sand:#f5ede0;        /* page background */
+    --paper:#fffdf8;       /* cards / surfaces */
+    --oat:#faf2e5;         /* alt panels */
+    --line:#e9dac1;        /* warm hairline */
+    --line-2:#ded0b6;
+    --star:#e0921f;
+    --white:#ffffff;
+    --maxw:1150px;
+    --radius:16px;
+    --shadow:0 24px 54px -28px rgba(45,25,12,.5);
+    --shadow-sm:0 12px 28px -18px rgba(45,25,12,.4);
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Kantumruy Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--sand);
+    line-height:1.7;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Stick No Bills","Kantumruy Pro",Impact,sans-serif;line-height:1;margin:0;font-weight:700;letter-spacing:.005em;text-transform:uppercase}
+  p{margin:0}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-left:22px;padding-right:22px}
+
+  .eyebrow{
+    font-family:"Kantumruy Pro",sans-serif;
+    font-size:.74rem;font-weight:700;letter-spacing:.19em;text-transform:uppercase;
+    color:var(--rust-d);margin:0 0 16px;display:flex;align-items:center;gap:11px;
+  }
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--rust);display:inline-block;flex:none}
+  .eyebrow.center{justify-content:center}
+  .eyebrow.on-dark{color:var(--rust-br)}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:"Kantumruy Pro",sans-serif;font-weight:700;font-size:1rem;
+    padding:14px 22px;border-radius:12px;text-decoration:none;border:2px solid transparent;
+    cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+    min-width:0;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{background:var(--rust-d);color:#fff;box-shadow:0 14px 28px -14px rgba(161,66,26,.8)}
+  .btn-primary:hover{transform:translateY(-2px);background:#8f3915}
+  .btn-cream{background:var(--paper);color:var(--rust-d);box-shadow:var(--shadow-sm)}
+  .btn-cream:hover{transform:translateY(-2px);background:#fff}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{border-color:var(--rust-br);color:var(--rust-br)}
+  .btn-outline{background:transparent;color:var(--rust-d);border-color:var(--rust)}
+  .btn-outline:hover{background:var(--rust);color:#fff}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:8px}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,237,224,.92);backdrop-filter:blur(9px);
+    border-bottom:1px solid var(--line);
+  }
+  .hdr{display:flex;align-items:center;gap:14px;min-height:68px;padding-top:9px;padding-bottom:9px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0;margin-right:auto}
+  .brand .mark{
+    flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(150deg,var(--rust-br),var(--rust-d));
+    color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),0 6px 15px -8px rgba(90,40,15,.7);
+  }
+  .brand .mark svg{width:25px;height:25px}
+  .brand .bt{min-width:0}
+  .brand .bn{font-family:"Stick No Bills",sans-serif;font-weight:700;font-size:1.5rem;line-height:.92;text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
+  .brand .bs{font-family:"Kantumruy Pro",sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:2px}
+  nav.desk{display:flex;gap:26px;align-items:center;margin-right:8px}
+  nav.desk a{color:var(--ink-soft);text-decoration:none;font-weight:600;font-size:.95rem}
+  nav.desk a:hover{color:var(--rust-d)}
+  .hdr .call{flex:none}
+  .hdr .btn-primary{padding:11px 17px;font-size:.95rem}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:
+     radial-gradient(1100px 560px at 88% -12%,var(--rust-tint),transparent 60%),
+     radial-gradient(760px 420px at -8% 110%,var(--rust-tint-2),transparent 58%),
+     var(--sand);}
+  .hero .wrap{position:relative;padding-top:62px;padding-bottom:66px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero-copy{min-width:0}
+  .pill{
+    display:inline-flex;align-items:center;gap:9px;background:var(--paper);border:1px solid var(--line);
+    border-radius:999px;padding:7px 15px 7px 12px;font-weight:600;font-size:.86rem;color:var(--ink-soft);
+    box-shadow:var(--shadow-sm);margin-bottom:22px;
+  }
+  .pill .rate{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+  .pill .stars{color:var(--star);letter-spacing:1px}
+  .hero h1{font-size:clamp(2.9rem,7.4vw,5.6rem);letter-spacing:.01em;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--rust-d)}
+  .hero .lead{margin-top:20px;font-size:1.14rem;color:var(--ink-soft);max-width:540px}
+  .hero-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:13px}
+  .hero-stats{
+    margin-top:38px;display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center;
+    padding-top:26px;border-top:1px solid var(--line);
+  }
+  .hstat{min-width:0}
+  .hstat b{display:block;font-family:"Stick No Bills",sans-serif;font-size:2rem;font-weight:700;color:var(--rust-d);line-height:.9}
+  .hstat span{font-size:.83rem;color:var(--muted);letter-spacing:.01em}
+
+  .hero-media{position:relative;min-width:0}
+  .hero-media .frame{
+    position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    border:6px solid var(--paper);rotate:1.4deg;
+  }
+  .hero-media .frame img{width:100%;height:100%;min-height:400px;object-fit:cover;display:block}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;z-index:2;background:var(--paper);
+    border:1px solid var(--line);border-radius:16px;padding:15px 18px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:14px;max-width:78%;
+  }
+  .hero-badge .bstars{color:var(--star);font-size:1.05rem;letter-spacing:1px;line-height:1}
+  .hero-badge b{font-family:"Stick No Bills",sans-serif;font-size:1.7rem;line-height:.85;color:var(--ink)}
+  .hero-badge small{display:block;color:var(--muted);font-size:.78rem;margin-top:4px;font-weight:600}
+  .hero-badge .divv{width:1px;align-self:stretch;background:var(--line)}
+  .hero-tag{
+    position:absolute;top:16px;right:-10px;z-index:2;background:var(--rust);color:#fff;
+    font-family:"Kantumruy Pro",sans-serif;font-weight:700;font-size:.74rem;letter-spacing:.05em;
+    padding:9px 14px;border-radius:12px;box-shadow:var(--shadow-sm);rotate:-2deg;text-transform:uppercase;
+  }
+
+  /* ---------- Trust bar ---------- */
+  .trustbar{background:var(--espresso);color:#e8d8c6}
+  .trustbar .wrap{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:center;align-items:center;padding-top:18px;padding-bottom:18px}
+  .trustbar .ti{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+  .trustbar .ti svg{width:20px;height:20px;flex:none;color:var(--rust-br)}
+
+  /* ---------- Section frame ---------- */
+  section{padding-top:84px;padding-bottom:84px}
+  .sec-head{max-width:700px;margin-bottom:46px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:clamp(2.1rem,5.6vw,3.4rem);font-weight:800;letter-spacing:.01em}
+  .sec-head p{margin-top:16px;color:var(--ink-soft);font-size:1.07rem}
+
+  /* ---------- The difference ---------- */
+  .diff .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+  .diff .media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .diff .media img{width:100%;height:100%;min-height:380px;object-fit:cover}
+  .diff .media .cap{
+    position:absolute;left:16px;bottom:16px;background:var(--paper);color:var(--ink);
+    font-weight:700;font-size:.82rem;padding:9px 14px;border-radius:11px;box-shadow:var(--shadow-sm);
+    display:flex;align-items:center;gap:8px;
+  }
+  .diff .media .cap svg{width:16px;height:16px;color:var(--rust-d)}
+  .diff h2{font-size:clamp(2.1rem,5.4vw,3.3rem);font-weight:800;letter-spacing:.01em}
+  .diff h2 em{font-style:normal;color:var(--rust-d)}
+  .diff .intro{margin-top:18px;color:var(--ink-soft);font-size:1.07rem}
+  .diff ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
+  .diff li{display:flex;gap:14px;align-items:flex-start}
+  .diff li .ck{width:30px;height:30px;border-radius:9px;flex:none;display:grid;place-items:center;background:var(--rust-tint);color:var(--rust-d);margin-top:2px}
+  .diff li .ck svg{width:18px;height:18px}
+  .diff li b{display:block;font-size:1.04rem;font-weight:700}
+  .diff li span.d{color:var(--ink-soft);font-size:.98rem}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--oat);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 26px;min-width:0;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-2)}
+  .card .ic{
+    width:52px;height:52px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;
+    background:linear-gradient(150deg,var(--rust-tint),#f2cdb2);color:var(--rust-d);
+    border:1px solid #eec6a9;
+  }
+  .card .ic svg{width:26px;height:26px}
+  .card h3{font-size:1.5rem;margin-bottom:9px;font-weight:700;letter-spacing:.01em}
+  .card p{color:var(--ink-soft);font-size:.99rem}
+  .card .flag{
+    display:inline-block;align-self:flex-start;margin-bottom:14px;font-size:.64rem;font-weight:800;letter-spacing:.11em;
+    text-transform:uppercase;color:var(--rust-d);background:var(--rust-tint);border:1px solid #eec6a9;
+    padding:5px 11px;border-radius:999px;font-family:"Kantumruy Pro",sans-serif;
+  }
+
+  /* ---------- Story / same-day split ---------- */
+  .story{background:var(--sand)}
+  .story .grid{display:grid;grid-template-columns:.96fr 1.04fr;gap:54px;align-items:center}
+  .story .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);position:relative}
+  .story .media img{width:100%;height:100%;min-height:360px;object-fit:cover}
+  .story h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;letter-spacing:.01em}
+  .story h2 em{font-style:normal;color:var(--rust-d)}
+  .story p{margin-top:16px;color:var(--ink-soft);font-size:1.05rem}
+  .story .quote{
+    margin-top:26px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--rust);
+    border-radius:12px;padding:20px 22px;box-shadow:var(--shadow-sm);
+  }
+  .story .quote p{margin:0;font-style:italic;font-size:1.06rem;color:var(--ink);line-height:1.55}
+  .story .quote .who{margin-top:10px;font-style:normal;font-weight:700;font-size:.9rem;color:var(--rust-d)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .chip{background:var(--paper);border:1px solid var(--line);color:var(--rust-d);font-weight:600;font-size:.9rem;padding:8px 14px;border-radius:999px}
+
+  /* ---------- Value ---------- */
+  .value{background:var(--espresso);color:#f0e2d3}
+  .value .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+  .value h2{font-size:clamp(2.1rem,5.4vw,3.3rem);color:#fff;font-weight:800;letter-spacing:.01em}
+  .value h2 em{font-style:normal;color:var(--rust-br)}
+  .value .lead{margin-top:18px;color:#d9c4b1;font-size:1.07rem}
+  .vgrid{display:grid;gap:16px;margin-top:26px}
+  .vitem{display:flex;gap:15px;align-items:flex-start;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:14px;padding:20px 22px}
+  .vitem .vic{width:44px;height:44px;border-radius:11px;flex:none;display:grid;place-items:center;background:var(--rust);color:#fff}
+  .vitem .vic svg{width:22px;height:22px}
+  .vitem h3{font-size:1.32rem;color:#fff;margin-bottom:5px;font-weight:700;letter-spacing:.01em}
+  .vitem p{color:#d3bda9;font-size:.97rem}
+  .value .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.14)}
+  .value .media img{width:100%;height:100%;min-height:420px;object-fit:cover}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--paper)}
+  .rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .rev{
+    background:var(--oat);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 26px 24px;min-width:0;display:flex;flex-direction:column;gap:12px;
+  }
+  .rev .stars{color:var(--star);font-size:1.02rem;letter-spacing:1.5px}
+  .rev blockquote{margin:0;font-size:1.07rem;line-height:1.55;color:var(--ink);font-weight:500}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:6px}
+  .rev .av{
+    width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(150deg,var(--rust-br),var(--rust-d));color:#fff;font-weight:700;font-family:"Stick No Bills",sans-serif;font-size:1.3rem;
+  }
+  .rev .who b{font-size:.98rem;font-weight:700;display:block;line-height:1.15}
+  .rev .who span{display:block;font-size:.8rem;color:var(--muted)}
+  .rev-note{text-align:center;margin-top:32px;color:var(--ink-soft);font-size:.98rem}
+  .rev-note a{color:var(--rust-d);font-weight:700;text-decoration:none}
+  .rev-note a:hover{text-decoration:underline}
+
+  /* ---------- Visit / CTA ---------- */
+  .visit{background:var(--oat);border-top:1px solid var(--line)}
+  .visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .visit h2{font-size:clamp(2.1rem,5.4vw,3.3rem);font-weight:800;letter-spacing:.01em}
+  .visit .lead{margin-top:16px;color:var(--ink-soft);font-size:1.07rem}
+  .info{margin-top:28px;display:grid;gap:2px}
+  .info .row{display:flex;gap:15px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+  .info .row:last-child{border-bottom:1px solid var(--line)}
+  .info .row .ri{width:40px;height:40px;border-radius:10px;flex:none;display:grid;place-items:center;background:var(--rust-tint);color:var(--rust-d)}
+  .info .row .ri svg{width:20px;height:20px}
+  .info .row .k{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .info .row .v{font-size:1.05rem;font-weight:600;color:var(--ink)}
+  .info .row .v a{color:var(--ink);text-decoration:none}
+  .info .row .v a:hover{color:var(--rust-d)}
+  .info .row .v small{display:block;font-weight:500;color:var(--muted);font-size:.86rem;margin-top:2px}
+
+  .cta-card{background:linear-gradient(160deg,var(--coffee),var(--espresso));color:#f0e2d3;border-radius:20px;padding:34px 30px;box-shadow:var(--shadow)}
+  .cta-card h3{font-size:2rem;margin-bottom:10px;color:#fff;font-weight:700;letter-spacing:.01em}
+  .cta-card p{color:#d3bda9;margin-bottom:22px}
+  .cta-card .btn{width:100%;margin-bottom:12px;font-size:1.05rem;padding:16px}
+  .cta-card .fine{font-size:.82rem;color:#b39c88;text-align:center;margin:8px 0 0}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:#160f0c;color:#c2ac98;padding-top:48px;padding-bottom:30px}
+  .foot{display:flex;flex-wrap:wrap;gap:26px 44px;justify-content:space-between;align-items:flex-start}
+  .foot .fb{display:flex;align-items:center;gap:12px;color:#fff}
+  .foot .fb .mark{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;flex:none;
+    background:linear-gradient(150deg,var(--rust-br),var(--rust-d));color:#fff;
+  }
+  .foot .fb .mark svg{width:23px;height:23px}
+  .foot .fb b{font-family:"Stick No Bills",sans-serif;font-size:1.5rem;color:#fff;text-transform:uppercase;letter-spacing:.01em}
+  .foot address{font-style:normal;line-height:1.75;font-size:.95rem}
+  .foot address a{color:var(--rust-br);text-decoration:none;font-weight:600}
+  .foot h4{font-family:"Kantumruy Pro",sans-serif;color:#fff;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px;font-weight:700}
+  .foot .legal{width:100%;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.83rem;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center}
+  .foot .legal a{color:var(--rust-br);text-decoration:none;font-weight:600}
+  .foot .legal .demo{color:#8a7361}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .hero-media .frame,.hero-tag{rotate:none}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:920px){
+    .hero-grid,.diff .grid,.story .grid,.value .grid,.visit .grid{grid-template-columns:1fr;gap:38px}
+    .diff .media,.story .media{order:-1}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .value .media{min-height:0}
+    .value .media img{min-height:300px}
+  }
+  @media (max-width:760px){
+    nav.desk{display:none}
+    section{padding-top:60px;padding-bottom:60px}
+    .hero .wrap{padding-top:46px;padding-bottom:54px}
+  }
+  @media (max-width:620px){
+    body{font-size:16px}
+    .cards,.rev-grid{grid-template-columns:1fr}
+    .hero-badge{max-width:none;left:12px;right:12px;bottom:12px}
+  }
+  @media (max-width:600px){
+    .wrap{padding-left:16px;padding-right:16px}
+    .brand .bn{white-space:normal;font-size:1.24rem;line-height:1.02;max-width:9.5em}
+    .brand .bs{display:none}
+    .hdr{gap:10px}
+    .hdr .btn-primary{padding:11px 12px}
+    .hdr .btn-primary .lbl{display:none}
+    .hero-cta .btn,.cta-card .btn{width:100%}
+    .hero-cta{gap:10px}
+  }
+</style>
+
+<header class="site">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Raya Automotive and Upfitting — home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a2 2 0 1 0 2.8 2.8l6-6a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1z"/></svg>
+      </span>
+      <span class="bt">
+        <span class="bn">Raya Automotive</span>
+        <span class="bs">&amp; Upfitting · Monterey, CA</span>
+      </span>
+    </a>
+    <nav class="desk" aria-label="Primary">
+      <a href="#difference">The Difference</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-primary call" href="tel:+18312089607">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="lbl">(831) 208-9607</span>
+    </a>
+  </div>
+</header>
+
+<a id="top"></a>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="pill">
+          <span class="rate"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 / 5</span>
+          from 35 Monterey drivers
+        </span>
+        <h1>The honest mechanic <em>Monterey trusts.</em></h1>
+        <p class="lead">Master mechanic Juan Raya and a small, trusted team — straight answers, fair prices and common-sense repairs on the vehicle you depend on. Right here in the heart of Monterey.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:+18312089607">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (831) 208-9607
+          </a>
+          <a class="btn btn-outline" href="sms:+18312089607">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text the shop
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><b>4.9★</b><span>rated by local drivers</span></div>
+          <div class="hstat"><b>35</b><span>five-star Google reviews</span></div>
+          <div class="hstat"><b>Same&nbsp;day</b><span>service when we can</span></div>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <span class="hero-tag">In the heart of Monterey</span>
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=1100&q=72&auto=format&fit=crop" alt="A well-maintained sports car parked on the coast, the kind of vehicle Raya Automotive cares for">
+        </div>
+        <div class="hero-badge">
+          <div>
+            <div class="bstars" aria-hidden="true">★★★★★</div>
+            <b>4.9</b>
+            <small>from 35 Google reviews</small>
+          </div>
+          <span class="divv" aria-hidden="true"></span>
+          <div>
+            <b>Honest</b>
+            <small>fair prices, explained clearly</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trustbar">
+  <div class="wrap">
+    <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg> Honest, upfront pricing</span>
+    <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a2 2 0 1 0 2.8 2.8l6-6a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1z"/></svg> Master mechanic Juan Raya</span>
+    <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Same-day service when we can</span>
+    <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> In the heart of Monterey</span>
+  </div>
+</div>
+
+<!-- The difference -->
+<section class="diff" id="difference">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <p class="eyebrow">Why drivers keep coming back</p>
+        <h2>Real answers, <em>not a runaround.</em></h2>
+        <p class="intro">One review said it best: after 20 years of searching for an honest, skilled mechanic in Monterey, they finally found the place. Juan explains what's actually wrong, gives you a common-sense solution, and charges a fair price for it — every time.</p>
+        <ul>
+          <li>
+            <span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><b>Everything explained clearly</b><span class="d">You'll hear what's going on with your vehicle in plain language — and what actually needs doing versus what can wait.</span></span>
+          </li>
+          <li>
+            <span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><b>Common-sense, cost-saving fixes</b><span class="d">Instead of pushing a pricey replacement part, Juan finds the smarter repair — one customer was saved thousands that way.</span></span>
+          </li>
+          <li>
+            <span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><b>Fair, competitive prices</b><span class="d">Affordable and honest — the reviews say it again and again. No scare tactics, no upsells.</span></span>
+          </li>
+          <li>
+            <span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><b>Quick to respond, same-day when we can</b><span class="d">Responsive and quick to get back to you — often able to get you in and back on the road the same day.</span></span>
+          </li>
+        </ul>
+        <div style="margin-top:30px">
+          <a class="btn btn-primary" href="tel:+18312089607">Talk it through with Juan</a>
+        </div>
+      </div>
+      <div class="media reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1636761358770-009ce3957519?w=950&q=72&auto=format&fit=crop" alt="Hands at work with a socket set during a hands-on vehicle repair">
+        <span class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Real work, honest answers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>Auto repair &amp; upfitting under one roof</h2>
+      <p>From the everyday maintenance that keeps you moving to the tricky problems other shops couldn't crack — dependable, honest work on the vehicle you rely on.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <span class="flag">Start here</span>
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>Warning lights, strange noises and problems that stumped everyone else — traced, tested and explained before any work begins.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a2 2 0 1 0 2.8 2.8l6-6a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1z"/></svg></div>
+        <h3>General repair</h3>
+        <p>Dependable repairs across most makes and models — done right the first time, at a price that makes sense.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l2-5 3 9 2-4h5"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Engine &amp; major work</h3>
+        <p>From rear main seals to the bigger jobs — the harder repairs handled with real skill and a straight explanation of the fix.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.9 2.9M16.2 16.2l2.9 2.9M2 12h4M18 12h4M4.9 19.1l2.9-2.9M16.2 7.8l2.9-2.9"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+        <h3>Maintenance</h3>
+        <p>The routine service that heads off expensive surprises — with honest guidance on what your vehicle really needs next.</p>
+      </div>
+      <div class="card reveal">
+        <span class="flag">Before you overpay</span>
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M21 12a9 9 0 1 1-5.6-8.3"/></svg></div>
+        <h3>Second opinions</h3>
+        <p>Got a big estimate somewhere else? Bring it by for an honest look and a common-sense take before you spend the money.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h13l-1.5-4h-10L3 12z"/><path d="M16 12h5v4H3v-4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h3>Upfitting</h3>
+        <p>It's right there in our name — outfitting and customizing your vehicle. Ask us what you have in mind and we'll talk it through.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Story / same-day -->
+<section class="story">
+  <div class="wrap">
+    <div class="grid">
+      <div class="media reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1760317890283-540a468b86f6?w=950&q=72&auto=format&fit=crop" alt="Close-up of a vehicle's underside during a suspension and undercarriage service">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">The smarter repair</p>
+        <h2>The fix that <em>saves you money.</em></h2>
+        <p>A lot of shops reach for the most expensive part on the shelf. Juan looks for the repair that actually solves the problem — and keeps more money in your pocket. It's the reason so many Monterey families bring every one of their vehicles here.</p>
+        <div class="quote">
+          <p>"Instead of having me spend thousands on a replacement part, Juan simply removed the problematic part and solved it. A true master mechanic — affordable, common-sense solutions with integrity."</p>
+          <div class="who">— The Maas-Baldwin Family · 5-star Google review</div>
+        </div>
+        <div class="chips">
+          <span class="chip">Honest diagnosis</span>
+          <span class="chip">Common-sense fixes</span>
+          <span class="chip">Fair pricing</span>
+          <span class="chip">Explained clearly</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Value -->
+<section class="value">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <p class="eyebrow on-dark">Why Monterey trusts Raya</p>
+        <h2>Treated like a neighbor, <em>not a number.</em></h2>
+        <p class="lead">This isn't a high-pressure chain shop. It's a small, trusted crew where you're told the truth, charged a fair price, and sent back out with your vehicle running right. Just read the reviews — 4.9 stars and counting.</p>
+        <div class="vgrid">
+          <div class="vitem">
+            <span class="vic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><h3>Honest to the core</h3><p>Straightforward and trustworthy — you'll hear what's really wrong and what genuinely needs doing.</p></div>
+          </div>
+          <div class="vitem">
+            <span class="vic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a3 3 0 0 0-3-1.5c-1.7 0-3 1-3 2.3 0 3 6 1.7 6 4.7 0 1.3-1.3 2.3-3 2.3a3 3 0 0 1-3-1.5M12 6.5v11"/></svg></span>
+            <div><h3>Fair, competitive prices</h3><p>Affordable and up front — reviewers call the pricing competitive and the value hard to beat.</p></div>
+          </div>
+          <div class="vitem">
+            <span class="vic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+            <div><h3>Above and beyond</h3><p>Responsive, quick to get back to you, and known for going the extra mile to help — right when you need it.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="media reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1599912027667-755b68b4dd3b?w=900&q=72&auto=format&fit=crop" alt="A warm, well-kept car interior — the level of care your vehicle gets here">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow center">In their words</p>
+      <h2>What Monterey drivers are saying</h2>
+      <p>A snapshot of the 4.9-star feedback Raya Automotive has earned from local drivers on Google.</p>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"After 20 years of searching for an honest, skilled mechanic in Monterey, I've finally found the place. Juan Raya is a true master mechanic — affordable, common-sense solutions and expert repairs, done with integrity."</blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">M</span><span><b>The Maas-Baldwin Family</b><span>5-star Google review</span></span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"AMAZING and FANTASTIC customer service. Competitive, affordable prices — and I pulled into his shop and was done in the blink of an eye. If you want a mechanic who is honest and explains things, look no further."</blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">H</span><span><b>Heather M.</b><span>5-star Google review</span></span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"Mr. Raya is a phenomenal mechanic. He fixed the rear main seal on my car and explained everything, answered all my questions. Such a great man — I'm for sure going back to Raya Automotive."</blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">D</span><span><b>Daniel S.</b><span>5-star Google review</span></span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"Very responsive, quick to get back to us, fair in his price, and able to get us in the same day. He went above and beyond. If you want someone honest, fair and who knows his cars, Raya Automotive is the place to go."</blockquote>
+        <figcaption class="who"><span class="av" aria-hidden="true">D</span><span><b>Denise M.</b><span>5-star Google review</span></span></figcaption>
+      </figure>
+    </div>
+    <p class="rev-note reveal">Five-star service is the standard here. <a href="tel:+18312089607">Call to book your visit →</a></p>
+  </div>
+</section>
+
+<!-- Visit / CTA -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <p class="eyebrow">Visit the shop</p>
+        <h2>Right in the heart of Monterey</h2>
+        <p class="lead">Give us a call or a text and we'll let you know the best time to bring it in. Honest answers, fair prices — the way it should be.</p>
+        <div class="info">
+          <div class="row">
+            <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><div class="k">Location</div><div class="v"><a href="https://www.google.com/maps/search/?api=1&query=Raya+Automotive+and+Upfitting+220+Dela+Vina+Ave+Monterey+CA+93940" target="_blank" rel="noopener">220 Dela Vina Ave, Monterey, CA 93940</a><small>Tap for directions</small></div></div>
+          </div>
+          <div class="row">
+            <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><div class="k">Phone &amp; text</div><div class="v"><a href="tel:+18312089607">(831) 208-9607</a> &nbsp;·&nbsp; <a href="sms:+18312089607">Text us</a></div></div>
+          </div>
+          <div class="row">
+            <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><div class="k">Hours</div><div class="v">Monday – Friday: 9:00 AM – 5:00 PM<small>Saturday &amp; Sunday: Closed</small></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="cta-card reveal">
+        <h3>Bring us what's going on.</h3>
+        <p>A warning light, a strange noise, a big estimate from another shop, or just the service it's due for — tell us about it and we'll give you a straight answer.</p>
+        <a class="btn btn-primary" href="tel:+18312089607">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (831) 208-9607
+        </a>
+        <a class="btn btn-ghost" href="sms:+18312089607">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text the shop
+        </a>
+        <p class="fine">Prefer to swing by? We're on Dela Vina Ave in Monterey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="fb"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a2 2 0 1 0 2.8 2.8l6-6a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1z"/></svg></span><b>Raya Automotive &amp; Upfitting</b></div>
+        <p style="margin-top:12px;max-width:38ch;font-size:.95rem">Honest, fair-priced auto repair and upfitting in the heart of Monterey — master mechanic Juan Raya and a small, trusted team.</p>
+      </div>
+      <address>
+        <h4>Visit</h4>
+        220 Dela Vina Ave<br>
+        Monterey, CA 93940<br>
+        <a href="tel:+18312089607">(831) 208-9607</a> · <a href="sms:+18312089607">Text us</a>
+      </address>
+      <address>
+        <h4>Hours</h4>
+        Mon – Fri: 9:00 AM – 5:00 PM<br>
+        Sat &amp; Sun: Closed<br>
+        <a href="#services">See all services</a>
+      </address>
+    </div>
+    <div class="legal">
+      <span>© 2026 Raya Automotive and Upfitting · Monterey, CA</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+      <span class="demo">Preview site · imagery shown is placeholder stock, replaced with the shop's own photos before launch.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Raya Automotive and Upfitting",
+  "image": "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=1200&q=70&auto=format&fit=crop",
+  "description": "Honest, fair-priced auto repair and upfitting in the heart of Monterey, CA — master mechanic Juan Raya and a small, trusted team. Diagnostics, general repair, engine work, maintenance and common-sense fixes. Rated 4.9 stars by local drivers.",
+  "url": "https://wilsoninnovations.net/raya-automotive/",
+  "telephone": "+18312089607",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "220 Dela Vina Ave",
+    "addressLocality": "Monterey",
+    "addressRegion": "CA",
+    "postalCode": "93940",
+    "addressCountry": "US"
+  },
+  "areaServed": "Monterey, CA",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "35"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ]
+}
+</script>
